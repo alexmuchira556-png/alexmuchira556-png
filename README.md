@@ -1,6 +1,6 @@
 # Hi, I'm Alex 👋
-### Cybersecurity | Digital Forensics | Network Security
-Cybersecurity and Digital Forensics | Aspiring SOC Analyst
+### Cybersecurity & Digital Forensics | Network Security | Vulnerability Assessment | Digital Evidence Analysis | Aspiring SOC Analyst L1
+Cybersecurity and Digital Forensics | Aspiring SOC Analyst |virtual assistant
 
 I am a Cybersecurity and Digital Forensics student with a developing practical foundation in network security, cybersecurity assessment, Linux administration, and digital forensic investigation.
 
