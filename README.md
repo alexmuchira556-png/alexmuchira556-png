@@ -1,10 +1,12 @@
 # Hi, I'm Alex 👋
 
-### Cybersecurity | Digital Forensics | Network Security
+### Cybersecurity and Digital Forensics Student | Aspiring SOC Analyst
 
-I am a Cybersecurity and Digital Forensics student developing practical skills in cybersecurity assessment, network security, digital evidence handling, and security analysis.
+I am a Cybersecurity and Digital Forensics student with a developing practical foundation in network security, cybersecurity assessment, Linux administration, and digital forensic investigation.
 
-My focus is on applying technical knowledge through hands-on laboratory exercises, controlled security testing, and documented investigations.
+I apply my knowledge through hands-on laboratory exercises, controlled security assessments, evidence collection, technical analysis, and security hardening.
+
+My professional goal is to develop into a competent **Security Operations Centre (SOC) Analyst – Level 1**, with the ability to support security monitoring, alert triage, incident detection, and initial digital investigations.
 
 ## 🎯 Career Objective
 
