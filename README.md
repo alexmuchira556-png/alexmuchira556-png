@@ -10,18 +10,19 @@ My professional goal is to develop into a competent Security Operations Centre (
 
 ## 🎯 Career Objective
 
-To develop into a skilled **SOC Analyst (Level 1)**, contributing to security monitoring, incident detection, initial investigation, and digital evidence analysis.
+To build a professional career in cybersecurity, progressing towards a **SOC Analyst Level 1** role. I aim to develop practical capabilities in security monitoring, log analysis, alert triage, incident detection, initial incident investigation, and digital evidence analysis.
 
 ## 🛡️ Areas of Interest
 
-- Cybersecurity Assessment
-- Network Security and Traffic Analysis
-- Digital Forensics and Evidence Handling
-- Vulnerability Assessment
-- Linux System Administration
-- Security Hardening
-- Incident Detection and Response
 - Security Operations Centre (SOC)
+- Security Monitoring and Alert Analysis
+- Network Security and Traffic Analysis
+- Cybersecurity Assessment
+- Vulnerability Assessment
+- Digital Forensics and Evidence Handling
+- Incident Detection and Response
+- Linux System Administration
+- Security Hardening and Access Control
 
 ## 🧰 Tools and Technologies
 
@@ -36,17 +37,20 @@ To develop into a skilled **SOC Analyst (Level 1)**, contributing to security mo
 - Wireshark
 - UFW Firewall
 
-**Development and Databases**
+**Programming and Databases**
 - Python
 - Flask
 - SQLite
-- Git and GitHub
 
 **Digital Forensics**
 - Autopsy
 - SHA-256 Evidence Hashing
-- Log Analysis
+- System and Application Log Analysis
 - Network Packet Analysis
+
+**Development and Version Control**
+- Git
+- GitHub
 
 ## 🔬 Featured Academic Project
 
@@ -54,26 +58,31 @@ To develop into a skilled **SOC Analyst (Level 1)**, contributing to security mo
 
 **Cybersecurity Assessment and Digital Forensic Investigation of a Simulated Hospital Appointment Management System**
 
-A controlled academic cybersecurity project involving:
+A practical academic project involving cybersecurity assessment and digital forensic investigation of a simulated hospital appointment application in a controlled virtual laboratory.
 
-- Virtual laboratory setup using VirtualBox.
-- Network security assessment using Kali Linux.
-- Security testing of a simulated Flask application.
-- Authentication and input validation testing.
-- Network traffic analysis using Wireshark.
-- Digital evidence collection and SHA-256 integrity verification.
-- Linux firewall configuration and security hardening.
-- Security retesting and documentation of findings.
+**Key Activities:**
+- Configured a virtual laboratory using Oracle VirtualBox.
+- Conducted network discovery and service enumeration using Nmap.
+- Deployed and assessed a Flask application on Ubuntu Server.
+- Evaluated authentication, access control, session management, and input validation.
+- Analysed network traffic using Wireshark.
+- Collected and examined system logs, application logs, database records, and network evidence.
+- Applied SHA-256 hashing for digital evidence integrity verification.
+- Examined forensic artefacts using Autopsy.
+- Implemented security improvements, including Argon2id password hashing, HTTPS, firewall restrictions, and database permissions.
+- Performed security retesting and documented findings and limitations.
 
-*This project uses a simulated environment and synthetic data.*
+**Technologies:** VirtualBox, Kali Linux, Ubuntu Server, Python, Flask, SQLite, Nmap, Wireshark, Autopsy, and UFW.
 
+*The project used a simulated application and synthetic data in a controlled academic laboratory.*
 ## 📚 Currently Developing
 
-- Linux and networking administration.
-- Cybersecurity assessment techniques.
-- Digital forensic investigation procedures.
-- Security monitoring and incident response.
-- Practical SOC Analyst skills.
+- Linux system administration and command-line operations.
+- Network security assessment and traffic analysis.
+- Digital forensic investigation and evidence handling.
+- Security monitoring, log analysis, and incident response.
+- Vulnerability identification and security hardening.
+- Practical skills for SOC Analyst Level 1 responsibilities.
 
 ## 🤝 Professional Interests
 
