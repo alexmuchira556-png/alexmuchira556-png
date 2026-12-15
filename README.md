@@ -89,6 +89,6 @@ A practical academic project involving cybersecurity assessment and digital fore
 I am interested in connecting with cybersecurity professionals, digital forensic practitioners, and technology enthusiasts to exchange knowledge, learn from practical experiences, and collaborate on responsible cybersecurity projects.
 
 I welcome opportunities for professional learning, mentorship, technical collaboration, and continuous development in cybersecurity and digital forensics.
----
+---  
 
 **Focus:** Learn continuously. Practice responsibly. Investigate systematically. Improve security.
