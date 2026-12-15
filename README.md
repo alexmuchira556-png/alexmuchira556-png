@@ -55,6 +55,7 @@ To build a professional career in cybersecurity, progressing towards a **SOC Ana
 ## 🔬 Featured Academic Project
 
 ### Hospital Appointment Management System (HAMS)
+[View HAMS Project Repository](https://github.com/alexmuchira556-png/hams-cybersecurity-digital-forensics) 
 
 **Cybersecurity Assessment and Digital Forensic Investigation of a Simulated Hospital Appointment Management System**
 
