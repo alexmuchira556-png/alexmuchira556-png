@@ -1,4 +1,4 @@
-# Hi, I'm Alex Muchira 👋
+# Hi, I'm Alex 👋
 
 ### Cybersecurity | Digital Forensics | Network Security
 
